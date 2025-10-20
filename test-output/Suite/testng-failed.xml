@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="none" name="Failed suite [Suite]">
+  <test parallel="none" name="Test(failed)" preserve-order="true">
+    <groups>
+      <run>
+        <exclude name="reg"/>
+        <exclude name="homepage"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="selenesePractice.TestNgDemo">
+        <methods>
+          <include name="login1"/>
+        </methods>
+      </class> <!-- selenesePractice.TestNgDemo -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
